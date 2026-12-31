@@ -7,7 +7,7 @@ Exercícios de Node.js, Express e EJS do curso técnico de Informática para Int
 | Pasta | O que faz |
 | --- | --- |
 | `atividade pratica/` | recebe três lados e diz se formam um triângulo e de que tipo (equilátero, isósceles ou escaleno) |
-| `lista ejs/Ex 1/` | categoria de natação pela idade (Infantil A, Infantil B, Juvenil A, Juvenil B, Sênior) |
+| `lista ejs/Ex 1/` | categoria pela idade (Infantil A, Infantil B, Juvenil A, Juvenil B, Sênior) |
 | `lista ejs/Ex 2/` | número de 1 a 7 vira o dia da semana |
 | `lista ejs/Ex 3/` | reajuste salarial por faixa (15%, 10%, 7,5% ou 5%) com o valor do aumento e o novo salário |
 | `lista ejs/ex4/` | o mesmo reajuste, com a resposta numa página separada (`/resultado`) |
@@ -33,7 +33,7 @@ O `ex4` não roda do jeito que está: os arquivos ficaram com número no nome (`
 
 ## Observações
 
-- As pastas `node_modules` foram enviadas junto nos commits antigos. Elas não precisam ficar no repositório: o `npm install` recria tudo a partir do `package.json`. O `.gitignore` novo evita que voltem.
+- As pastas `node_modules` não ficam no repositório: o `npm install` recria tudo a partir do `package.json`.
 - Não tem testes automáticos.
 
 ## Autor
