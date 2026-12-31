@@ -23,7 +23,7 @@ node index.js
 
 Abre `http://localhost:3000`. Todos usam a porta 3000, então rode um de cada vez.
 
-O `ex4` não roda do jeito que está: os arquivos ficaram com número no nome (`app 4.js`, `index 11.ejs`, `resultado 6.ejs`, `package 6.json`) e as views não estão numa pasta `views/`. Pra rodar, renomeie pra `app.js`, `package.json`, `views/index.ejs` e `views/resultado.ejs`.
+O `ex4` não roda do jeito que está: os arquivos ficaram com número no nome (`app 4.js`, `index 11.ejs`, `resultado 6.ejs`, `package 6.json`) e as views não estão numa pasta `views/`. Pra rodar, renomeie pra `app.js`, `package.json`, `views/index.ejs` e `views/resultado.ejs` e use `node app.js` no lugar de `node index.js`.
 
 ## O que eu aprendi
 
